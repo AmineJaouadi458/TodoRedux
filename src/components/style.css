@@ -1,0 +1,22 @@
+#add-tasks-form {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+}
+#tasks-list {
+  width: 30%;
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+#task-item h3 {
+  margin: 0;
+}
+#task-item {
+  border-radius: 7px;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}

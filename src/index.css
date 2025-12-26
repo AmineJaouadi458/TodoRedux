@@ -1,0 +1,8 @@
+@import url("https://fonts.googleapis.com/css?family=Parkinsans:300,regular,500,600,700,800");
+* {
+  box-sizing: border-box;
+  font-family: "Parkinsans";
+}
+body {
+  margin: 0;
+}
